@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Analisis KNN</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f7f6;
+        }
+        .card-custom {
+            border: none;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            background: #ffffff;
+            overflow: hidden;
+        }
+        .result-badge {
+            background-color: #e2f0d9;
+            color: #385723;
+            border: 2px solid #a9d18e;
+            border-radius: 12px;
+            padding: 15px;
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        .img-preview {
+            max-height: 280px;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="/"><i class="bi bi-cpu-fill text-warning me-2"></i>FRUIT CLASSIFIER AI</a>
+            <a href="/" class="btn btn-outline-light btn-sm"><i class="bi bi-arrow-left me-1"></i> Kembali</a>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-7 col-lg-6">
+
+                <div class="card card-custom p-4 p-sm-5 text-center">
+                    
+                    <h3 class="fw-bold text-secondary mb-4">Hasil Pemrosesan Model KNN</h3>
+                    
+                    <div class="mb-4">
+                        <p class="text-muted small mb-2">Gambar yang kamu unggah:</p>
+                        <img src="{{ gambar_user }}" alt="User Upload" class="img-fluid img-preview">
+                    </div>
+                    
+                    <hr class="text-muted my-4">
+
+                    <div class="mb-4">
+                        <span class="text-dark d-block mb-2 fw-semibold">Terdeteksi Sebagai:</span>
+                        <div class="result-badge shadow-sm">
+                            <i class="bi bi-tag-fill me-2 text-success"></i>{{ hasil }}
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mt-4">
+                        <a href="/" class="btn btn-dark btn-lg py-2 fs-6 fw-semibold">
+                            <i class="bi bi-arrow-repeat me-2"></i>Coba Gambar Lain
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
